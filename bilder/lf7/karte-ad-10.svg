@@ -1,0 +1,37 @@
+<svg viewBox="0 0 320 310" xmlns="http://www.w3.org/2000/svg" role="img" font-family="system-ui, sans-serif" font-size="12" fill="none" stroke="#060e15" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+<rect x="70" y="10" width="180" height="40" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<text x="160" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="#060e15" stroke="none">Restholz</text>
+<text x="160" y="43" text-anchor="middle" font-size="12" fill="#060e15" stroke="none">Fichte, Tanne, Kiefer</text>
+<line x1="110" y1="50" x2="85.3" y2="71.4" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="80,76 83.2,69.0 87.4,73.8" fill="#060e15" stroke="none"/>
+<line x1="210" y1="50" x2="234.7" y2="71.4" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="240,76 232.6,73.8 236.8,69.0" fill="#060e15" stroke="none"/>
+<rect x="10" y="78" width="140" height="64" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<rect x="170" y="78" width="140" height="64" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<text x="80" y="96" text-anchor="middle" font-size="12" font-weight="700" fill="#060e15" stroke="none">Nassverfahren</text>
+<text x="80" y="114" text-anchor="middle" font-size="12" fill="#060e15" stroke="none">Lignin</text>
+<text x="80" y="130" text-anchor="middle" font-size="12" fill="#060e15" stroke="none">bindet</text>
+<text x="240" y="96" text-anchor="middle" font-size="12" font-weight="700" fill="#060e15" stroke="none">Trockenverfahren</text>
+<text x="240" y="114" text-anchor="middle" font-size="12" fill="#060e15" stroke="none">ca. 4 % PUR-Harz</text>
+<text x="240" y="130" text-anchor="middle" font-size="12" fill="#060e15" stroke="none">1 % Paraffin</text>
+<line x1="10" y1="156" x2="310" y2="156" stroke="#c4cbd2" stroke-width="1.2"/>
+<text x="10" y="174" text-anchor="start" font-size="12" font-weight="700" fill="#970d63" stroke="none">Platte ab 60 mm</text>
+<text x="10" y="188" text-anchor="start" font-size="12" font-weight="700" fill="#970d63" stroke="none">frei über den Sparren</text>
+<rect x="200" y="166" width="100" height="16" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/>
+<rect x="206" y="182" width="14" height="36" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<rect x="282" y="182" width="14" height="36" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<text x="10" y="212" text-anchor="start" font-size="12" fill="#060e15" stroke="none">ohne Schalung</text>
+<line x1="10" y1="226" x2="310" y2="226" stroke="#c4cbd2" stroke-width="1.2"/>
+<text x="10" y="240" text-anchor="start" font-size="12" fill="#060e15" stroke="none">nach der Spanne der schwerste der vier</text>
+<rect x="116.3" y="248" width="154.7" height="12" fill="#970d63" stroke="#060e15" stroke-width="1.2"/>
+<line x1="10" y1="268" x2="300" y2="268" stroke="#060e15" stroke-width="1.4"/>
+<line x1="10.0" y1="268" x2="10.0" y2="272" stroke="#060e15" stroke-width="1.2"/>
+<text x="10.0" y="286" text-anchor="middle" font-size="12" fill="#060e15" stroke="none">0</text>
+<line x1="106.7" y1="268" x2="106.7" y2="272" stroke="#060e15" stroke-width="1.2"/>
+<text x="106.7" y="286" text-anchor="middle" font-size="12" fill="#060e15" stroke="none">100</text>
+<line x1="203.3" y1="268" x2="203.3" y2="272" stroke="#060e15" stroke-width="1.2"/>
+<text x="203.3" y="286" text-anchor="middle" font-size="12" fill="#060e15" stroke="none">200</text>
+<line x1="300.0" y1="268" x2="300.0" y2="272" stroke="#060e15" stroke-width="1.2"/>
+<text x="300.0" y="286" text-anchor="middle" font-size="12" fill="#060e15" stroke="none">300</text>
+<text x="310" y="302" text-anchor="end" font-size="12" fill="#060e15" stroke="none">Rohdichte in kg/m³</text>
+</svg>

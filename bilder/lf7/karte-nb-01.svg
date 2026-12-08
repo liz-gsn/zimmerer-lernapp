@@ -1,0 +1,20 @@
+<svg viewBox="0 0 320 282" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="13" fill="#060e15">
+<g transform="translate(0,-30)">
+  <polygon points="24,180 190,180 190,50" fill="#c4cbd2" stroke="#060e15" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="190" y1="180" x2="190" y2="50" stroke="#970d63" stroke-width="3"/>
+  <line x1="24" y1="180" x2="190" y2="180" stroke="#060e15" stroke-width="3"/>
+  <polyline points="178,180 178,168 190,168" fill="none" stroke="#060e15" stroke-width="1.5"/>
+  <path d="M56 180 A32 32 0 0 0 49.2 160.3" fill="none" stroke="#060e15" stroke-width="1.5"/>
+  <text x="64" y="174" font-size="15" font-weight="bold">α</text>
+  <text x="198" y="108" fill="#970d63" font-weight="bold">Firsthöhe</text>
+  <text x="198" y="124" fill="#970d63">Gegenkathete</text>
+  <text x="107" y="202" text-anchor="middle" font-weight="bold">Grundmaß (Ankathete)</text>
+  <text x="14" y="76" font-weight="bold">Sparren</text>
+  <text x="14" y="92">Hypotenuse</text>
+  <line x1="50" y1="98" x2="71" y2="143" stroke="#3b434b" stroke-width="1.2"/>
+  <text x="14" y="234">sin α = Firsthöhe : Sparren</text>
+  <text x="14" y="254">cos α = Grundmaß : Sparren</text>
+  <text x="14" y="274">tan α = Firsthöhe : Grundmaß</text>
+  <text x="14" y="298" fill="#3b434b">Sparren² = Firsthöhe² + Grundmaß²</text>
+</g>
+</svg>

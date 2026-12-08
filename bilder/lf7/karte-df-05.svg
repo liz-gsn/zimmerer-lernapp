@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 356" fill="none" stroke="#060e15" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<text x="160" y="16" font-size="12" text-anchor="middle" fill="#3b434b" font-weight="normal" stroke="none" font-family="system-ui, sans-serif">Merkhilfe, keine feste Reihenfolge</text>
+<rect x="10" y="24" width="300" height="102" rx="4" fill="none" stroke-width="1.8"/>
+<rect x="10" y="24" width="300" height="26" rx="4" fill="#c4cbd2"/>
+<text x="20" y="42" font-size="13" text-anchor="start" fill="#060e15" font-weight="bold" stroke="none" font-family="system-ui, sans-serif">Wie viele Dachflächen?</text>
+<text x="20" y="68" font-size="12" text-anchor="start" fill="#060e15" font-weight="normal" stroke="none" font-family="system-ui, sans-serif">eine Fläche</text>
+<text x="300" y="68" font-size="12" text-anchor="end" fill="#970d63" font-weight="bold" stroke="none" font-family="system-ui, sans-serif">Pultdach</text>
+<text x="20" y="87" font-size="12" text-anchor="start" fill="#060e15" font-weight="normal" stroke="none" font-family="system-ui, sans-serif">zwei Flächen, ein First</text>
+<text x="300" y="87" font-size="12" text-anchor="end" fill="#970d63" font-weight="bold" stroke="none" font-family="system-ui, sans-serif">Satteldach</text>
+<text x="20" y="106" font-size="12" text-anchor="start" fill="#060e15" font-weight="normal" stroke="none" font-family="system-ui, sans-serif">zwei verschieden große</text>
+<text x="300" y="121" font-size="12" text-anchor="end" fill="#970d63" font-weight="bold" stroke="none" font-family="system-ui, sans-serif">Einhüftiges Satteldach</text>
+<rect x="10" y="134" width="300" height="87" rx="4" fill="none" stroke-width="1.8"/>
+<rect x="10" y="134" width="300" height="26" rx="4" fill="#c4cbd2"/>
+<text x="20" y="152" font-size="13" text-anchor="start" fill="#060e15" font-weight="bold" stroke="none" font-family="system-ui, sans-serif">Was ist mit dem Giebel?</text>
+<text x="20" y="178" font-size="12" text-anchor="start" fill="#060e15" font-weight="normal" stroke="none" font-family="system-ui, sans-serif">Giebelseite ganz geneigt</text>
+<text x="300" y="178" font-size="12" text-anchor="end" fill="#970d63" font-weight="bold" stroke="none" font-family="system-ui, sans-serif">Walmdach</text>
+<text x="20" y="197" font-size="12" text-anchor="start" fill="#060e15" font-weight="normal" stroke="none" font-family="system-ui, sans-serif">nur oben am First</text>
+<text x="300" y="197" font-size="12" text-anchor="end" fill="#970d63" font-weight="bold" stroke="none" font-family="system-ui, sans-serif">Krüppelwalmdach</text>
+<text x="20" y="216" font-size="12" text-anchor="start" fill="#060e15" font-weight="normal" stroke="none" font-family="system-ui, sans-serif">alle Flächen in einer Spitze</text>
+<text x="300" y="216" font-size="12" text-anchor="end" fill="#970d63" font-weight="bold" stroke="none" font-family="system-ui, sans-serif">Zeltdach</text>
+<rect x="10" y="229" width="300" height="68" rx="4" fill="none" stroke-width="1.8"/>
+<rect x="10" y="229" width="300" height="26" rx="4" fill="#c4cbd2"/>
+<text x="20" y="247" font-size="13" text-anchor="start" fill="#060e15" font-weight="bold" stroke="none" font-family="system-ui, sans-serif">Knick oder Zickzack?</text>
+<text x="20" y="273" font-size="12" text-anchor="start" fill="#060e15" font-weight="normal" stroke="none" font-family="system-ui, sans-serif">Knick, unten steiler</text>
+<text x="300" y="273" font-size="12" text-anchor="end" fill="#970d63" font-weight="bold" stroke="none" font-family="system-ui, sans-serif">Mansarddach</text>
+<text x="20" y="292" font-size="12" text-anchor="start" fill="#060e15" font-weight="normal" stroke="none" font-family="system-ui, sans-serif">steil und flach im Wechsel</text>
+<text x="300" y="292" font-size="12" text-anchor="end" fill="#970d63" font-weight="bold" stroke="none" font-family="system-ui, sans-serif">Sheddach</text>
+<rect x="10" y="305" width="300" height="49" rx="4" fill="none" stroke-width="1.8"/>
+<rect x="10" y="305" width="300" height="26" rx="4" fill="#c4cbd2"/>
+<text x="20" y="323" font-size="13" text-anchor="start" fill="#060e15" font-weight="bold" stroke="none" font-family="system-ui, sans-serif">Neigung zu sehen?</text>
+<text x="20" y="349" font-size="12" text-anchor="start" fill="#060e15" font-weight="normal" stroke="none" font-family="system-ui, sans-serif">keine sichtbare Neigung</text>
+<text x="300" y="349" font-size="12" text-anchor="end" fill="#970d63" font-weight="bold" stroke="none" font-family="system-ui, sans-serif">Flachdach</text>
+</svg>

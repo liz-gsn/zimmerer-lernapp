@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 255" role="img" aria-label="Fächer mit drei Neigungsbereichen: Flachdach, flach geneigtes Dach, Steildach">
+<path d="M20,215 L220,215 A200,200 0 0 0 219.2,197.6 Z" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/>
+<path d="M20,215 L219.2,197.6 A200,200 0 0 0 193.2,115.0 Z" fill="none" stroke="#060e15" stroke-width="1.5"/>
+<path d="M20,215 L193.2,115.0 A200,200 0 0 0 120.0,41.8 Z" fill="#970d63" fill-opacity="0.3" stroke="#060e15" stroke-width="1.5"/>
+<path d="M90,215 A70,70 0 0 0 80.6,180.0" fill="none" stroke="#060e15" stroke-width="1.5"/>
+<text x="100" y="205" font-size="14" font-style="italic" fill="#060e15" font-family="system-ui, sans-serif">α</text>
+<text x="22" y="231" font-size="12" fill="#3b434b" font-family="system-ui, sans-serif">Waagerechte</text>
+<text x="228" y="196" font-size="12" font-weight="700" fill="#060e15" font-family="system-ui, sans-serif">Flachdach</text>
+<text x="228" y="211" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">unter 5°</text>
+<text x="226" y="150" font-size="12" font-weight="700" fill="#060e15" font-family="system-ui, sans-serif">flach geneigt</text>
+<text x="226" y="165" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">5° bis 30°</text>
+<text x="204" y="88" font-size="12" font-weight="700" fill="#060e15" font-family="system-ui, sans-serif">Steildach</text>
+<text x="204" y="103" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">über 30°</text>
+<text x="160" y="245" text-anchor="middle" font-size="12" fill="#3b434b" font-family="system-ui, sans-serif">α: Winkel Dachfläche zur Waagerechten</text>
+</svg>

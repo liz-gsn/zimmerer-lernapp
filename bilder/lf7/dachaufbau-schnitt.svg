@@ -1,0 +1,23 @@
+<svg viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="13" fill="none" stroke="#060e15" stroke-width="1.8" stroke-linejoin="round">
+<path d="M38 26 Q44.5 18 51.0 26 T64 26 Q70.5 18 77.0 26 T90 26 Q96.5 18 103.0 26 T116 26 Q122.5 18 129.0 26 T142 26 Q148.5 18 155.0 26 T168 26 Q174.5 18 181.0 26 T194 26 Q200.5 18 207.0 26 T220 26 Q226.5 18 233.0 26 T246 26 Q252.5 18 259.0 26 T272 26"/>
+<path d="M38 31 Q44.5 23 51.0 31 T64 31 Q70.5 23 77.0 31 T90 31 Q96.5 23 103.0 31 T116 31 Q122.5 23 129.0 31 T142 31 Q148.5 23 155.0 31 T168 31 Q174.5 23 181.0 31 T194 31 Q200.5 23 207.0 31 T220 31 Q226.5 23 233.0 31 T246 31 Q252.5 23 259.0 31 T272 31" />
+<rect x="38" y="40" width="212" height="12" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<rect x="43" y="52" width="14" height="12" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<rect x="128" y="52" width="14" height="12" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<rect x="213" y="52" width="14" height="12" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<path d="M38 64 L62 64 Q92.5 80 123 64 L147 64 Q177.5 80 208 64 L232 64 L250 64" stroke-width="2.4"/>
+<rect x="38" y="64" width="24" height="86" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<rect x="123" y="64" width="24" height="86" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<rect x="208" y="64" width="24" height="86" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<rect x="62" y="90" width="61" height="60" fill="#c4cbd2" stroke="#060e15" stroke-width="1.2"/>
+<polyline points="62,94 72,146 82,94 92,146 102,94 112,146 122,94" stroke="#3b434b" stroke-width="1"/><rect x="147" y="90" width="61" height="60" fill="#c4cbd2" stroke="#060e15" stroke-width="1.2"/>
+<polyline points="147,94 157,146 167,94 177,146 187,94 197,146 207,94" stroke="#3b434b" stroke-width="1"/><rect x="232" y="90" width="18" height="60" fill="#c4cbd2" stroke="#060e15" stroke-width="1.2"/>
+<polyline points="232,94 242,146" stroke="#3b434b" stroke-width="1"/><line x1="38" y1="154" x2="250" y2="154" stroke-width="3" stroke-dasharray="9 3"/>
+<circle cx="240" cy="25" r="2.2" fill="#060e15" stroke="none"/><line x1="240" y1="25" x2="268" y2="24" stroke="#3b434b" stroke-width="1.2"/><text x="272" y="28" text-anchor="start" font-weight="700" fill="#060e15" stroke="none" font-size="15">A</text>
+<circle cx="236" cy="46" r="2.2" fill="#060e15" stroke="none"/><line x1="236" y1="46" x2="268" y2="44" stroke="#3b434b" stroke-width="1.2"/><text x="272" y="48" text-anchor="start" font-weight="700" fill="#060e15" stroke="none" font-size="15">B</text>
+<circle cx="220" cy="58" r="2.2" fill="#060e15" stroke="none"/><line x1="220" y1="58" x2="268" y2="64" stroke="#3b434b" stroke-width="1.2"/><text x="272" y="68" text-anchor="start" font-weight="700" fill="#060e15" stroke="none" font-size="15">C</text>
+<circle cx="177.5" cy="72" r="2.2" fill="#060e15" stroke="none"/><line x1="177.5" y1="72" x2="268" y2="86" stroke="#3b434b" stroke-width="1.2"/><text x="272" y="88" text-anchor="start" font-weight="700" fill="#060e15" stroke="none" font-size="15">D</text>
+<circle cx="50" cy="110" r="2.2" fill="#060e15" stroke="none"/><line x1="50" y1="110" x2="20" y2="110" stroke="#3b434b" stroke-width="1.2"/><text x="3" y="115" text-anchor="start" font-weight="700" fill="#060e15" stroke="none" font-size="15">E</text>
+<circle cx="241" cy="125" r="2.2" fill="#060e15" stroke="none"/><line x1="241" y1="125" x2="268" y2="124" stroke="#3b434b" stroke-width="1.2"/><text x="272" y="128" text-anchor="start" font-weight="700" fill="#060e15" stroke="none" font-size="15">F</text>
+<circle cx="240" cy="154" r="2.2" fill="#060e15" stroke="none"/><line x1="240" y1="154" x2="268" y2="146" stroke="#3b434b" stroke-width="1.2"/><text x="272" y="150" text-anchor="start" font-weight="700" fill="#060e15" stroke="none" font-size="15">G</text>
+</svg>

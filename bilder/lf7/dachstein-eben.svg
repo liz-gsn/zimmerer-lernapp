@@ -1,0 +1,19 @@
+<svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#060e15" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="30,72.2 102.8,72.2 175.6,72.2 248.4,72.2 248.4,54 290,54 290,35.8 217.2,35.8 144.4,35.8 71.6,35.8 71.6,54 30,54" fill="#5d6a75" stroke="#060e15" stroke-width="1.8"/>
+<polyline points="28.8,215.9 89.7,136.1" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="61,215.9 28.8,215.9 89.7,136.1 122,136.1" fill="#c4cbd2" stroke="#c4cbd2" stroke-width="0.8"/>
+<polyline points="122,136.1 89.7,136.1" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polyline points="61,215.9 122,136.1" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polyline points="61,201.8 122,122" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="117.4,201.8 61,201.8 122,122 178.4,122" fill="#c4cbd2" stroke="#c4cbd2" stroke-width="0.8"/>
+<polygon points="173.9,201.8 117.4,201.8 178.4,122 234.8,122" fill="#c4cbd2" stroke="#c4cbd2" stroke-width="0.8"/>
+<polyline points="198,230 259,150.2" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="198,230 198,215.9 259,136.1 259,150.2" fill="#aab3bc" stroke="#aab3bc" stroke-width="0.8"/>
+<polyline points="198,215.9 259,136.1" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="230.3,201.8 173.9,201.8 234.8,122 291.2,122" fill="#c4cbd2" stroke="#c4cbd2" stroke-width="0.8"/>
+<polyline points="230.3,215.9 291.2,136.1" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="230.3,215.9 230.3,201.8 291.2,122 291.2,136.1" fill="#aab3bc" stroke="#aab3bc" stroke-width="0.8"/>
+<polyline points="291.2,122 234.8,122 178.4,122 122,122" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polyline points="230.3,201.8 291.2,122" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="28.8,230 85.2,230 141.6,230 198,230 198,215.9 230.3,215.9 230.3,201.8 173.9,201.8 117.4,201.8 61,201.8 61,215.9 28.8,215.9" fill="#8d99a5" stroke="#060e15" stroke-width="1.8"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg viewBox="0 0 320 294" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="13" fill="#060e15">
+  <text x="14" y="18" font-weight="bold">Baulich: Wasser ableiten</text>
+  <rect x="20" y="82" width="110" height="34" fill="#c4cbd2" stroke="#060e15" stroke-width="1.8"/>
+  <path d="M100 56 C93 66 93 74 100 74 C107 74 107 66 100 56 Z" fill="#970d63" stroke="#970d63" stroke-width="1"/>
+  <text x="46" y="104" text-anchor="middle" font-size="12">Pfette</text>
+  <text x="75" y="140" text-anchor="middle">Pfettenkopf gerade</text>
+  <text x="75" y="156" text-anchor="middle">ohne Schräge</text>
+  <polygon points="180,82 270,82 290,116 180,116" fill="#c4cbd2" stroke="#060e15" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M246 56 C239 66 239 74 246 74 C253 74 253 66 246 56 Z" fill="#970d63" stroke="#970d63" stroke-width="1"/>
+  <text x="206" y="104" text-anchor="middle" font-size="12">Pfette</text>
+  <line x1="276" y1="80" x2="296" y2="112" stroke="#970d63" stroke-width="2"/>
+  <polyline points="295.2,103.1 296,112 288.4,107.3" fill="none" stroke="#970d63" stroke-width="2"/>
+  <text x="235" y="140" text-anchor="middle">Pfettenkopf abgeschrägt</text>
+  <text x="235" y="156" text-anchor="middle">Wasser läuft ab</text>
+  <g transform="translate(0,-30)">
+  <text x="14" y="218" font-weight="bold">Baulich: Trennlage unter der Fußpfette</text>
+  <rect x="90" y="236" width="130" height="40" fill="none" stroke="#060e15" stroke-width="1.8"/>
+  <text x="155" y="261" text-anchor="middle">Fußpfette</text>
+  <rect x="30" y="280" width="260" height="30" fill="#c4cbd2" stroke="#060e15" stroke-width="1.8"/>
+  <text x="160" y="300" text-anchor="middle">Beton / Mauerwerk</text>
+  <line x1="90" y1="278" x2="220" y2="278" stroke="#970d63" stroke-width="4"/>
+  <line x1="244" y1="256" x2="214" y2="276" stroke="#970d63" stroke-width="1.5"/>
+  <text x="248" y="260" fill="#970d63" font-weight="bold">Trennlage</text>
+</g>
+</svg>

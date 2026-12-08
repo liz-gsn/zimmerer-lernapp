@@ -1,0 +1,64 @@
+<svg viewBox="0 0 320 304" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="13" fill="#060e15">
+  <rect x="10" y="78" width="16" height="16" fill="#c4cbd2" stroke="#060e15" stroke-width="1.4"/>
+  <rect x="66" y="78" width="16" height="16" fill="#c4cbd2" stroke="#060e15" stroke-width="1.4"/>
+  <line x1="10" y1="78" x2="82" y2="78" stroke="#060e15" stroke-width="3"/>
+  <rect x="13" y="68" width="10" height="10" fill="none" stroke="#970d63" stroke-width="2"/>
+  <rect x="69" y="68" width="10" height="10" fill="none" stroke="#970d63" stroke-width="2"/>
+  <text x="46" y="112" text-anchor="middle" font-size="12">1 Fußpfetten</text>
+  <text x="46" y="126" text-anchor="middle" font-size="12">legen, noch</text>
+  <text x="46" y="140" text-anchor="middle" font-size="12">nicht fest</text>
+  <rect x="114" y="78" width="16" height="16" fill="#c4cbd2" stroke="#060e15" stroke-width="1.4"/>
+  <rect x="170" y="78" width="16" height="16" fill="#c4cbd2" stroke="#060e15" stroke-width="1.4"/>
+  <line x1="114" y1="78" x2="186" y2="78" stroke="#060e15" stroke-width="3"/>
+  <rect x="117" y="68" width="10" height="10" fill="none" stroke="#060e15" stroke-width="2"/>
+  <rect x="173" y="68" width="10" height="10" fill="none" stroke="#060e15" stroke-width="2"/>
+  <rect x="148" y="42" width="4" height="36" fill="#970d63" stroke="#970d63" stroke-width="1.5"/>
+  <text x="150" y="112" text-anchor="middle" font-size="12">2 Pfosten</text>
+  <text x="150" y="126" text-anchor="middle" font-size="12">stellen, sichern</text>
+  <rect x="218" y="78" width="16" height="16" fill="#c4cbd2" stroke="#060e15" stroke-width="1.4"/>
+  <rect x="274" y="78" width="16" height="16" fill="#c4cbd2" stroke="#060e15" stroke-width="1.4"/>
+  <line x1="218" y1="78" x2="290" y2="78" stroke="#060e15" stroke-width="3"/>
+  <rect x="221" y="68" width="10" height="10" fill="none" stroke="#060e15" stroke-width="2"/>
+  <rect x="277" y="68" width="10" height="10" fill="none" stroke="#060e15" stroke-width="2"/>
+  <rect x="252" y="42" width="4" height="36" fill="#060e15" stroke="#060e15" stroke-width="1.5"/>
+  <rect x="249" y="32" width="10" height="10" fill="none" stroke="#970d63" stroke-width="2"/>
+  <line x1="254" y1="52" x2="240" y2="40" stroke="#970d63" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="254" y1="52" x2="268" y2="40" stroke="#970d63" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="254" y="112" text-anchor="middle" font-size="12">3 Firstpfette +</text>
+  <text x="254" y="126" text-anchor="middle" font-size="12">Kopfbänder</text>
+  <rect x="10" y="214" width="16" height="16" fill="#c4cbd2" stroke="#060e15" stroke-width="1.4"/>
+  <rect x="66" y="214" width="16" height="16" fill="#c4cbd2" stroke="#060e15" stroke-width="1.4"/>
+  <line x1="10" y1="214" x2="82" y2="214" stroke="#060e15" stroke-width="3"/>
+  <rect x="13" y="204" width="10" height="10" fill="none" stroke="#060e15" stroke-width="2"/>
+  <rect x="69" y="204" width="10" height="10" fill="none" stroke="#060e15" stroke-width="2"/>
+  <rect x="44" y="178" width="4" height="36" fill="#060e15" stroke="#060e15" stroke-width="1.5"/>
+  <rect x="41" y="168" width="10" height="10" fill="none" stroke="#060e15" stroke-width="2"/>
+  <polyline points="18,204 46,168 74,204" fill="none" stroke="#970d63" stroke-width="6" stroke-linejoin="round"/>
+  <polyline points="18,204 46,168 74,204" fill="none" stroke="#060e15" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="46" y="248" text-anchor="middle" font-size="12">4 Erstes Giebel-</text>
+  <text x="46" y="262" text-anchor="middle" font-size="12">paar auflegen</text>
+  <rect x="114" y="214" width="16" height="16" fill="#c4cbd2" stroke="#060e15" stroke-width="1.4"/>
+  <rect x="170" y="214" width="16" height="16" fill="#c4cbd2" stroke="#060e15" stroke-width="1.4"/>
+  <line x1="114" y1="214" x2="186" y2="214" stroke="#060e15" stroke-width="3"/>
+  <rect x="117" y="204" width="10" height="10" fill="none" stroke="#060e15" stroke-width="2"/>
+  <rect x="173" y="204" width="10" height="10" fill="none" stroke="#060e15" stroke-width="2"/>
+  <rect x="148" y="178" width="4" height="36" fill="#060e15" stroke="#060e15" stroke-width="1.5"/>
+  <rect x="145" y="168" width="10" height="10" fill="none" stroke="#060e15" stroke-width="2"/>
+  <polyline points="122,204 150,168 178,204" fill="none" stroke="#970d63" stroke-width="6" stroke-linejoin="round"/>
+  <polyline points="122,204 150,168 178,204" fill="none" stroke="#060e15" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="150" y="248" text-anchor="middle" font-size="12">5 Paar Hausmitte,</text>
+  <text x="150" y="262" text-anchor="middle" font-size="12">2. Giebelpaar,</text>
+  <text x="150" y="276" text-anchor="middle" font-size="12">restliche Paare</text>
+  <rect x="218" y="214" width="16" height="16" fill="#c4cbd2" stroke="#060e15" stroke-width="1.4"/>
+  <rect x="274" y="214" width="16" height="16" fill="#c4cbd2" stroke="#060e15" stroke-width="1.4"/>
+  <line x1="218" y1="214" x2="290" y2="214" stroke="#060e15" stroke-width="3"/>
+  <rect x="221" y="204" width="10" height="10" fill="none" stroke="#970d63" stroke-width="2"/>
+  <rect x="277" y="204" width="10" height="10" fill="none" stroke="#970d63" stroke-width="2"/>
+  <rect x="252" y="178" width="4" height="36" fill="#060e15" stroke="#060e15" stroke-width="1.5"/>
+  <rect x="249" y="168" width="10" height="10" fill="none" stroke="#060e15" stroke-width="2"/>
+  <polyline points="226,204 254,168 282,204" fill="none" stroke="#060e15" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="254" y="248" text-anchor="middle" font-size="12">6 Flucht prüfen,</text>
+  <text x="254" y="262" text-anchor="middle" font-size="12">dann fest verbinden</text>
+  <circle cx="254" cy="168" r="6" fill="none" stroke="#970d63" stroke-width="2"/>
+  <text x="160" y="296" text-anchor="middle" font-size="12" fill="#3b434b">gestrichelt: Kopfbänder, sie laufen in Längsrichtung</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg viewBox="0 0 320 314" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="13" fill="#060e15">
+  <rect x="14" y="14" width="140" height="88" rx="8" fill="none" stroke="#970d63" stroke-width="2.2"/>
+  <rect x="166" y="14" width="140" height="88" rx="8" fill="none" stroke="#3b434b" stroke-width="2.2"/>
+  <text x="84" y="36" text-anchor="middle" font-weight="bold">DIN 4074-1</text>
+  <text x="84" y="70" text-anchor="middle" font-size="28" font-weight="bold" fill="#970d63">S10</text>
+  <text x="84" y="92" text-anchor="middle">trägt</text>
+  <text x="236" y="36" text-anchor="middle" font-weight="bold">DIN 68365</text>
+  <text x="236" y="64" text-anchor="middle">Güteklasse</text>
+  <text x="236" y="92" text-anchor="middle">nur Aussehen</text>
+  <text x="160" y="124" text-anchor="middle" fill="#3b434b">höhere S-Zahl = strenger sortiert</text>
+  <text x="14" y="152" font-weight="bold">Holzliste: eine Zeile je Position</text>
+  <rect x="14" y="162" width="296" height="26" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/>
+  <rect x="14" y="188" width="296" height="26" fill="none" stroke="#060e15" stroke-width="1.5"/>
+  <text x="29.0" y="180" text-anchor="middle" font-size="12" font-weight="bold">Nr.</text>
+  <text x="29.0" y="206" text-anchor="middle" font-size="12">1</text>
+  <text x="89.0" y="180" text-anchor="middle" font-size="12" font-weight="bold">Benennung</text>
+  <text x="89.0" y="206" text-anchor="middle" font-size="12">Pfosten</text>
+  <line x1="44" y1="162" x2="44" y2="214" stroke="#060e15" stroke-width="1"/>
+  <text x="172.0" y="180" text-anchor="middle" font-size="12" font-weight="bold">Material</text>
+  <text x="172.0" y="206" text-anchor="middle" font-size="12">NH S10</text>
+  <line x1="134" y1="162" x2="134" y2="214" stroke="#060e15" stroke-width="1"/>
+  <text x="260.0" y="180" text-anchor="middle" font-size="12" font-weight="bold">Schnittklasse</text>
+  <text x="260.0" y="206" text-anchor="middle" font-size="12">A</text>
+  <line x1="210" y1="162" x2="210" y2="214" stroke="#060e15" stroke-width="1"/>
+  <rect x="14" y="226" width="296" height="26" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/>
+  <rect x="14" y="252" width="296" height="26" fill="none" stroke="#060e15" stroke-width="1.5"/>
+  <text x="35.0" y="244" text-anchor="middle" font-size="12" font-weight="bold">Stück</text>
+  <text x="35.0" y="270" text-anchor="middle" font-size="12">3</text>
+  <text x="82.0" y="244" text-anchor="middle" font-size="12" font-weight="bold">Breite</text>
+  <text x="82.0" y="270" text-anchor="middle" font-size="12">10</text>
+  <line x1="56" y1="226" x2="56" y2="278" stroke="#060e15" stroke-width="1"/>
+  <text x="130.0" y="244" text-anchor="middle" font-size="12" font-weight="bold">Höhe</text>
+  <text x="130.0" y="270" text-anchor="middle" font-size="12">12</text>
+  <line x1="108" y1="226" x2="108" y2="278" stroke="#060e15" stroke-width="1"/>
+  <text x="177.0" y="244" text-anchor="middle" font-size="12" font-weight="bold">Länge</text>
+  <text x="177.0" y="270" text-anchor="middle" font-size="12">2,500</text>
+  <line x1="152" y1="226" x2="152" y2="278" stroke="#060e15" stroke-width="1"/>
+  <text x="237.0" y="244" text-anchor="middle" font-size="12" font-weight="bold">ges. Länge</text>
+  <text x="237.0" y="270" text-anchor="middle" font-size="12">7,500</text>
+  <line x1="202" y1="226" x2="202" y2="278" stroke="#060e15" stroke-width="1"/>
+  <text x="291.0" y="244" text-anchor="middle" font-size="12" font-weight="bold">m³</text>
+  <text x="291.0" y="270" text-anchor="middle" font-size="12">0,090</text>
+  <line x1="272" y1="226" x2="272" y2="278" stroke="#060e15" stroke-width="1"/>
+  <text x="14" y="302" fill="#3b434b" font-size="12">Breite, Höhe in cm; Längen in m</text>
+</svg>

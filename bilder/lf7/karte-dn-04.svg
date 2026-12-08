@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 290" role="img" aria-label="Links Deckung mit Klammern und Nägeln gesichert, rechts eine unter der Deckung, die Wasser in die Rinne führt">
+<text x="80" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#060e15" font-family="system-ui, sans-serif">Deckteile sichern</text>
+<text x="240" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#060e15" font-family="system-ui, sans-serif">Wasser abführen</text>
+<line x1="160" y1="10" x2="160" y2="270" stroke="#c4cbd2" stroke-width="1.5"/>
+<g transform="translate(15,175) rotate(-28.3)"><rect x="0" y="6" width="140" height="8" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/><rect x="0" y="-9" width="34" height="9" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/><line x1="17" y1="-16" x2="17" y2="7" stroke="#970d63" stroke-width="2.5"/><circle cx="17" cy="-16" r="2.5" fill="#970d63"/><rect x="30" y="-9" width="34" height="9" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/><line x1="47" y1="-16" x2="47" y2="7" stroke="#970d63" stroke-width="2.5"/><circle cx="47" cy="-16" r="2.5" fill="#970d63"/><rect x="60" y="-9" width="34" height="9" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/><line x1="77" y1="-16" x2="77" y2="7" stroke="#970d63" stroke-width="2.5"/><circle cx="77" cy="-16" r="2.5" fill="#970d63"/><rect x="90" y="-9" width="34" height="9" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/><line x1="107" y1="-16" x2="107" y2="7" stroke="#970d63" stroke-width="2.5"/><circle cx="107" cy="-16" r="2.5" fill="#970d63"/></g>
+<g transform="translate(175,175) rotate(-28.3)"><rect x="0" y="-2" width="140" height="14" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/><rect x="12" y="-15" width="8" height="9" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/><rect x="52" y="-15" width="8" height="9" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/><rect x="100" y="-15" width="8" height="9" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/><rect x="0" y="-24" width="34" height="9" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/><rect x="30" y="-24" width="34" height="9" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/><rect x="60" y="-24" width="34" height="9" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/><line x1="-8" y1="-5" x2="140" y2="-5" stroke="#970d63" stroke-width="3"/></g>
+<line x1="170" y1="178" x2="170.0" y2="192.0" stroke="#970d63" stroke-width="1.5"/><polygon points="170.0,196.0 166.9,188.6 173.1,188.6" fill="#970d63"/>
+<path d="M163,188 V206 H190 V198" fill="none" stroke="#060e15" stroke-width="2"/>
+<text x="198" y="214" text-anchor="start" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">Rinne</text>
+<text x="170" y="94" text-anchor="start" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">Deckung</text>
+<line x1="204" y1="96" x2="232" y2="114" stroke="#060e15" stroke-width="1.5"/>
+<text x="214" y="76" text-anchor="start" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">Dachlatte</text>
+<line x1="255" y1="81" x2="259" y2="109" stroke="#060e15" stroke-width="1.5"/>
+<text x="312" y="46" text-anchor="end" font-size="12" font-weight="700" fill="#970d63" font-family="system-ui, sans-serif">wasserführende Ebene</text>
+<line x1="305" y1="51" x2="284" y2="108" stroke="#970d63" stroke-width="1.5"/>
+<text x="236" y="172" text-anchor="start" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">Sparren</text>
+<line x1="262" y1="160" x2="268" y2="141" stroke="#060e15" stroke-width="1.5"/>
+<text x="24" y="204" text-anchor="start" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">Dachlatte</text>
+<line x1="52" y1="194" x2="70" y2="163" stroke="#060e15" stroke-width="1.5"/>
+<text x="80" y="250" text-anchor="middle" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">Klammer, Schraube, Nagel</text>
+<text x="240" y="258" text-anchor="middle" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">unter der Deckung</text>
+<text x="240" y="273" text-anchor="middle" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">führt Wasser zur Rinne</text>
+</svg>

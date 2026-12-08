@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" role="img" aria-label="Unterspannbahn in drei überlappenden Streifen von unten nach oben verlegt, daneben der Durchhang zwischen zwei Konterlatten">
+<text x="10" y="16" font-size="12" fill="#3b434b" font-family="system-ui, sans-serif">Von unten nach oben verlegt, Stöße ≥ 10 cm</text>
+<g transform="translate(0,-70)">
+<g transform="translate(20,250) rotate(-25)"><rect x="0" y="0" width="275" height="8" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/><line x1="0" y1="-5" x2="110" y2="-5" stroke="#970d63" stroke-width="3"/><line x1="86" y1="-9" x2="196" y2="-9" stroke="#970d63" stroke-width="3"/><line x1="172" y1="-13" x2="272" y2="-13" stroke="#970d63" stroke-width="3"/><line x1="86" y1="-12" x2="86" y2="14" stroke="#3b434b" stroke-width="1" stroke-dasharray="3 3"/><line x1="110" y1="-12" x2="110" y2="14" stroke="#3b434b" stroke-width="1" stroke-dasharray="3 3"/><line x1="86" y1="14" x2="110" y2="14" stroke="#060e15" stroke-width="1.5"/><line x1="86" y1="9" x2="86" y2="19" stroke="#060e15" stroke-width="1.5"/><line x1="110" y1="9" x2="110" y2="19" stroke="#060e15" stroke-width="1.5"/><line x1="172" y1="-12" x2="172" y2="14" stroke="#3b434b" stroke-width="1" stroke-dasharray="3 3"/><line x1="196" y1="-12" x2="196" y2="14" stroke="#3b434b" stroke-width="1" stroke-dasharray="3 3"/><line x1="172" y1="14" x2="196" y2="14" stroke="#060e15" stroke-width="1.5"/><line x1="172" y1="9" x2="172" y2="19" stroke="#060e15" stroke-width="1.5"/><line x1="196" y1="9" x2="196" y2="19" stroke="#060e15" stroke-width="1.5"/><line x1="240" y1="-24" x2="164.0" y2="-24.0" stroke="#970d63" stroke-width="1.5"/><polygon points="160.0,-24.0 167.4,-27.1 167.4,-20.9" fill="#970d63"/><line x1="150" y1="-20" x2="74.0" y2="-20.0" stroke="#970d63" stroke-width="1.5"/><polygon points="70.0,-20.0 77.4,-23.1 77.4,-16.9" fill="#970d63"/></g>
+<text x="117" y="245" text-anchor="middle" font-size="12" font-weight="700" fill="#060e15" font-family="system-ui, sans-serif">≥ 10 cm</text>
+<text x="195" y="209" text-anchor="middle" font-size="12" font-weight="700" fill="#060e15" font-family="system-ui, sans-serif">≥ 10 cm</text>
+<text x="268" y="112" text-anchor="middle" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">First</text>
+<path d="M4,252 V272 H26 V264" fill="none" stroke="#060e15" stroke-width="2"/>
+<text x="4" y="288" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">Rinne</text>
+<rect x="185" y="215" width="16" height="12" fill="none" stroke="#060e15" stroke-width="1.5"/><rect x="284" y="215" width="16" height="12" fill="none" stroke="#060e15" stroke-width="1.5"/>
+<path d="M185,227 Q242,251 300,227" fill="none" stroke="#970d63" stroke-width="3"/>
+<line x1="210" y1="215" x2="210" y2="227" stroke="#060e15" stroke-width="1.5"/><line x1="206" y1="215" x2="214" y2="215" stroke="#060e15" stroke-width="1.5"/><line x1="206" y1="227" x2="214" y2="227" stroke="#060e15" stroke-width="1.5"/>
+<line x1="242" y1="227" x2="242" y2="239" stroke="#060e15" stroke-width="1.5"/><line x1="238" y1="227" x2="246" y2="227" stroke="#060e15" stroke-width="1.5"/><line x1="238" y1="239" x2="246" y2="239" stroke="#060e15" stroke-width="1.5"/>
+<text x="242" y="262" text-anchor="middle" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">Durchhang höchstens</text>
+<text x="242" y="277" text-anchor="middle" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">so groß wie die</text>
+<text x="242" y="292" text-anchor="middle" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">Konterlatte dick</text>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<svg viewBox="0 0 320 176" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="14" fill="none" stroke="#060e15" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="35.0,118.5 72.9,148.8 72.9,117.8 35.0,87.5" fill="none" stroke="#3b434b" stroke-width="1.5"/>
+<polygon points="72.9,148.8 173.9,117.2 173.9,86.3 72.9,117.8" fill="none" stroke="#3b434b" stroke-width="1.5"/>
+<polygon points="173.9,117.2 224.4,157.6 224.4,126.7 173.9,86.3" fill="none" stroke="#3b434b" stroke-width="1.5"/>
+<polygon points="224.4,157.6 285.0,138.7 285.0,107.8 254.7,95.6 224.4,126.7" fill="none" stroke="#3b434b" stroke-width="1.5"/>
+<polygon points="35.0,87.5 72.9,117.8 84.2,71.6" fill="#c4cbd2" />
+<polygon points="72.9,117.8 173.9,86.3 185.3,40.0 84.2,71.6" fill="#c4cbd2" />
+<polygon points="173.9,86.3 224.4,126.7 254.7,95.6 185.3,40.0" fill="#c4cbd2" />
+<line x1="84.2" y1="71.6" x2="185.3" y2="40.0" stroke="#060e15" stroke-width="3.5"/>
+<line x1="185.3" y1="40.0" x2="254.7" y2="95.6" stroke="#060e15" stroke-width="3.5"/>
+<line x1="72.9" y1="117.8" x2="84.2" y2="71.6" stroke="#060e15" stroke-width="2"/>
+<line x1="35.0" y1="87.5" x2="84.2" y2="71.6" stroke="#060e15" stroke-width="2"/>
+<line x1="173.9" y1="86.3" x2="185.3" y2="40.0" stroke="#060e15" stroke-width="2"/>
+<line x1="119.6" y1="60.5" x2="109.6" y2="26.5" stroke="#970d63" stroke-width="1.5"/>
+<text x="107.1" y="23.4" text-anchor="middle" fill="#970d63" stroke="none" font-weight="700" font-size="16">A</text>
+<line x1="123.4" y1="102.1" x2="109.4" y2="132.1" stroke="#970d63" stroke-width="1.5"/>
+<text x="105.6" y="145.7" text-anchor="middle" fill="#970d63" stroke="none" font-weight="700" font-size="16">B</text>
+<line x1="239.5" y1="111.1" x2="273.5" y2="117.1" stroke="#970d63" stroke-width="1.5"/>
+<text x="282.4" y="124.2" text-anchor="middle" fill="#970d63" stroke="none" font-weight="700" font-size="16">C</text>
+<line x1="78.6" y1="94.7" x2="44.6" y2="80.7" stroke="#970d63" stroke-width="1.5"/>
+<text x="36.2" y="82.8" text-anchor="middle" fill="#970d63" stroke="none" font-weight="700" font-size="16">D</text>
+<line x1="179.6" y1="63.1" x2="181.6" y2="29.1" stroke="#970d63" stroke-width="1.5"/>
+<text x="182.1" y="25.7" text-anchor="middle" fill="#970d63" stroke="none" font-weight="700" font-size="16">E</text>
+</svg>

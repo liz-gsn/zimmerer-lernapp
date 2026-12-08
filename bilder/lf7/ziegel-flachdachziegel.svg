@@ -1,0 +1,21 @@
+<svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#060e15" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="49.6,71.2 129.7,71.2 209.9,71.2 290,71.2 290,63.8 265.5,63.8 265.5,56.5 167.4,56.5 69.2,56.5 69.2,36.8 30,36.8 30,45.4 49.6,45.4" fill="#5d6a75" stroke="#060e15" stroke-width="1.8"/>
+<polyline points="28.3,203.4 90.5,122" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polyline points="58.7,218.6 120.9,137.2" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="58.7,203.4 28.3,203.4 90.5,122 120.9,122" fill="#c4cbd2" stroke="#c4cbd2" stroke-width="0.8"/>
+<polygon points="58.7,218.6 58.7,203.4 120.9,122 120.9,137.2" fill="#aab3bc" stroke="#aab3bc" stroke-width="0.8"/>
+<polyline points="120.9,122 90.5,122" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polyline points="58.7,203.4 120.9,122" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="134.6,218.6 58.7,218.6 120.9,137.2 196.8,137.2" fill="#c4cbd2" stroke="#c4cbd2" stroke-width="0.8"/>
+<polygon points="210.5,218.6 134.6,218.6 196.8,137.2 272.7,137.2" fill="#c4cbd2" stroke="#c4cbd2" stroke-width="0.8"/>
+<polyline points="210.5,224.3 272.7,142.9" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="210.5,224.3 210.5,218.6 272.7,137.2 272.7,142.9" fill="#aab3bc" stroke="#aab3bc" stroke-width="0.8"/>
+<polyline points="272.7,137.2 196.8,137.2 120.9,137.2" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polyline points="210.5,218.6 272.7,137.2" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="229.5,224.3 210.5,224.3 272.7,142.9 291.7,142.9" fill="#c4cbd2" stroke="#c4cbd2" stroke-width="0.8"/>
+<polyline points="229.5,230 291.7,148.6" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="229.5,230 229.5,224.3 291.7,142.9 291.7,148.6" fill="#aab3bc" stroke="#aab3bc" stroke-width="0.8"/>
+<polyline points="291.7,142.9 272.7,142.9" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polyline points="229.5,224.3 291.7,142.9" fill="none" stroke="#060e15" stroke-width="1.8"/>
+<polygon points="43.5,230 105.5,230 167.5,230 229.5,230 229.5,224.3 210.5,224.3 210.5,218.6 134.6,218.6 58.7,218.6 58.7,203.4 28.3,203.4 28.3,210.1 43.5,210.1" fill="#8d99a5" stroke="#060e15" stroke-width="1.8"/>
+</svg>

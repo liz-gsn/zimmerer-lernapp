@@ -1,0 +1,36 @@
+<svg viewBox="0 0 320 270" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="12" fill="none" stroke="#060e15" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(40,205) rotate(-25)">
+<rect x="0" y="0" width="276" height="9" fill="#c4cbd2"/>
+<rect x="46" y="-7" width="8" height="7" fill="#fff"/>
+<rect x="84" y="-7" width="8" height="7" fill="#fff"/>
+<rect x="122" y="-7" width="8" height="7" fill="#fff"/>
+<rect x="160" y="-7" width="8" height="7" fill="#fff"/>
+<rect x="198" y="-7" width="8" height="7" fill="#fff"/>
+<rect x="236" y="-7" width="8" height="7" fill="#fff"/>
+<line x1="0" y1="-26" x2="50" y2="-26" stroke="#3b434b" stroke-width="1.2"/>
+<line x1="0" y1="-26" x2="50" y2="-26" stroke="#970d63" stroke-width="3"/>
+<line x1="240" y1="-26" x2="276" y2="-26" stroke="#970d63" stroke-width="3"/>
+<line x1="50" y1="-26" x2="240" y2="-26" stroke="#3b434b" stroke-width="1.2"/>
+<line x1="0" y1="-32" x2="0" y2="-20" stroke="#3b434b" stroke-width="1.2"/>
+<line x1="50" y1="-32" x2="50" y2="-20" stroke="#3b434b" stroke-width="1.2"/>
+<line x1="88" y1="-32" x2="88" y2="-20" stroke="#3b434b" stroke-width="1.2"/>
+<line x1="126" y1="-32" x2="126" y2="-20" stroke="#3b434b" stroke-width="1.2"/>
+<line x1="164" y1="-32" x2="164" y2="-20" stroke="#3b434b" stroke-width="1.2"/>
+<line x1="202" y1="-32" x2="202" y2="-20" stroke="#3b434b" stroke-width="1.2"/>
+<line x1="240" y1="-32" x2="240" y2="-20" stroke="#3b434b" stroke-width="1.2"/>
+<line x1="276" y1="-32" x2="276" y2="-20" stroke="#3b434b" stroke-width="1.2"/>
+<line x1="0" y1="24" x2="276" y2="24" stroke="#3b434b" stroke-width="1.2"/>
+<line x1="0" y1="18" x2="0" y2="30" stroke="#3b434b" stroke-width="1.2"/><line x1="276" y1="18" x2="276" y2="30" stroke="#3b434b" stroke-width="1.2"/>
+</g>
+<text x="41.5" y="153.1" text-anchor="middle" fill="#970d63" stroke="none" font-weight="700">LAT</text>
+<text x="83.1" y="138.1" text-anchor="middle" fill="#060e15" stroke="none" >LA</text>
+<text x="117.5" y="122.1" text-anchor="middle" fill="#060e15" stroke="none" >LA</text>
+<text x="152.0" y="106.0" text-anchor="middle" fill="#060e15" stroke="none" >LA</text>
+<text x="186.4" y="90.0" text-anchor="middle" fill="#060e15" stroke="none" >LA</text>
+<text x="220.9" y="73.9" text-anchor="middle" fill="#060e15" stroke="none" >LA</text>
+<text x="253.7" y="52.0" text-anchor="middle" fill="#970d63" stroke="none" font-weight="700">LAF</text>
+<text x="183.7" y="190.6" text-anchor="middle" fill="#060e15" stroke="none" font-weight="700">s (Sparrenlänge)</text>
+<text x="8" y="250" fill="#3b434b" stroke="none">Traufe</text>
+<text x="316" y="38" text-anchor="end" fill="#3b434b" stroke="none">First</text>
+<text x="312" y="262" text-anchor="end" fill="#060e15" stroke="none">s = LAT + n · LA + LAF</text>
+</svg>

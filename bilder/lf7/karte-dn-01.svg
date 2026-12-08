@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 290" role="img" aria-label="Haus im Schnitt mit Dachhaut und Tragwerk unter Wind, Regen, Schnee und Sonne">
+<g stroke="#060e15" stroke-width="1.5" fill="#c4cbd2"><ellipse cx="40" cy="38" rx="22" ry="11"/><ellipse cx="62" cy="34" rx="18" ry="10"/></g>
+<g stroke="#3b434b" stroke-width="1.5"><line x1="30" y1="54" x2="26" y2="68"/><line x1="44" y1="54" x2="40" y2="68"/><line x1="58" y1="54" x2="54" y2="68"/></g>
+<text x="10" y="92" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">Regen, Schnee</text>
+<text x="10" y="110" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">−20 °C</text>
+<text x="10" y="128" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">Wind</text>
+<line x1="10" y1="140" x2="58.0" y2="140.0" stroke="#060e15" stroke-width="1.5"/><polygon points="62.0,140.0 54.6,143.1 54.6,136.9" fill="#060e15"/><line x1="10" y1="155" x2="58.0" y2="155.0" stroke="#060e15" stroke-width="1.5"/><polygon points="62.0,155.0 54.6,158.1 54.6,151.9" fill="#060e15"/><line x1="10" y1="170" x2="58.0" y2="170.0" stroke="#060e15" stroke-width="1.5"/><polygon points="62.0,170.0 54.6,173.1 54.6,166.9" fill="#060e15"/>
+<circle cx="285" cy="38" r="13" fill="none" stroke="#060e15" stroke-width="2"/>
+<g stroke="#060e15" stroke-width="2"><line x1="285" y1="14" x2="285" y2="20"/><line x1="285" y1="56" x2="285" y2="62"/><line x1="261" y1="38" x2="267" y2="38"/><line x1="303" y1="38" x2="309" y2="38"/><line x1="268" y1="21" x2="272" y2="25"/><line x1="298" y1="51" x2="302" y2="55"/><line x1="302" y1="21" x2="298" y2="25"/><line x1="272" y1="51" x2="268" y2="55"/></g>
+<text x="285" y="80" text-anchor="middle" font-size="12" fill="#060e15" font-family="system-ui, sans-serif">+70 °C</text>
+<rect x="75" y="194" width="170" height="76" fill="#c4cbd2" stroke="#060e15" stroke-width="1.5"/>
+<line x1="20" y1="270" x2="300" y2="270" stroke="#060e15" stroke-width="1.5"/>
+<polyline points="40,190 160,100 280,190" fill="none" stroke="#970d63" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="55,194 160,115 265,194" fill="none" stroke="#060e15" stroke-width="3" stroke-linejoin="round"/>
+<text x="160" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#060e15" font-family="system-ui, sans-serif">Tragwerk: trägt</text>
+<text x="188" y="98" font-size="12" font-weight="700" fill="#970d63" font-family="system-ui, sans-serif">Dachhaut: schützt</text>
+<line x1="250" y1="104" x2="250.0" y2="160.0" stroke="#970d63" stroke-width="1.5"/><polygon points="250.0,164.0 246.9,156.6 253.1,156.6" fill="#970d63"/>
+<line x1="132" y1="163" x2="116.0" y2="153.0" stroke="#060e15" stroke-width="1.5"/><polygon points="113.0,151.0 120.3,152.2 117.0,157.4" fill="#060e15"/>
+<text x="160" y="286" text-anchor="middle" font-size="12" fill="#3b434b" font-family="system-ui, sans-serif">Außen schützt die Haut, innen trägt das Gerüst</text>
+</svg>

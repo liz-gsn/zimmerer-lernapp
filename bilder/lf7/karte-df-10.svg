@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 298" fill="none" stroke="#060e15" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(3.0 2.2) scale(0.481)" stroke-width="3.32">
+<polygon points="147.9,149.5 194.3,124.4 194.3,202.9 147.9,228.0 147.9,149.5" fill="#ffffff"/>
+<polygon points="29.2,110.3 88.5,68.4 147.9,149.5 147.9,228.0 29.2,188.8 29.2,110.3" fill="#ffffff"/>
+<polygon points="88.5,68.4 192.9,12.0 290.8,145.8 232.8,177.1 194.3,124.4 147.9,149.5 88.5,68.4" fill="#c4cbd2"/>
+<polygon points="194.3,124.4 232.8,177.1 232.8,215.7 194.3,202.9 194.3,124.4" fill="#ffffff"/>
+<polygon points="232.8,215.7 290.8,184.3 290.8,145.8 232.8,177.1" fill="#ffffff"/>
+</g>
+<text x="8.0" y="20.0" font-family="system-ui, sans-serif" font-size="16" text-anchor="start" fill="#970d63" font-weight="bold" stroke="none">1</text>
+<text x="80.0" y="132.0" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#060e15" font-weight="bold" stroke="none">Schleppdach</text>
+<g transform="translate(163.0 2.2) scale(0.481)" stroke-width="3.32">
+<polygon points="160.0,40.3 212.4,12.0 279.5,102.7 227.1,62.5 160.0,40.3" fill="#c4cbd2"/>
+<polygon points="40.5,115.1 92.9,18.2 160.0,40.3 107.6,68.7 40.5,115.1" fill="#aab3bc"/>
+<polygon points="174.7,159.4 227.1,62.5 279.5,102.7 279.5,171.3 174.7,228.0 174.7,159.4" fill="#ffffff"/>
+<polygon points="40.5,115.1 107.6,68.7 174.7,159.4 174.7,228.0 40.5,183.7 40.5,115.1" fill="#ffffff"/>
+<polygon points="160.0,40.3 227.1,62.5 174.7,159.4 160.0,40.3" fill="#aab3bc"/>
+<polygon points="160.0,40.3 174.7,159.4 107.6,68.7" fill="#c4cbd2"/>
+</g>
+<text x="168.0" y="20.0" font-family="system-ui, sans-serif" font-size="16" text-anchor="start" fill="#970d63" font-weight="bold" stroke="none">2</text>
+<text x="240.0" y="132.0" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#060e15" font-weight="bold" stroke="none">Kreuzdach</text>
+<g transform="translate(1.1 158.3) scale(0.493)" stroke-width="3.24">
+<polygon points="12.0,77.3 104.7,27.2 138.6,17.6 45.9,67.8 12.0,77.3" fill="#d9dee3"/>
+<polygon points="45.9,67.8 138.6,17.6 172.4,49.5 79.8,99.7 45.9,67.8" fill="#c4cbd2"/>
+<polygon points="79.8,99.7 172.4,49.5 206.3,40.0 113.7,90.1 79.8,99.7" fill="#d9dee3"/>
+<polygon points="113.7,90.1 206.3,40.0 240.2,71.9 147.6,122.0 113.7,90.1" fill="#c4cbd2"/>
+<polygon points="147.6,122.0 240.2,71.9 274.1,62.4 181.4,112.5 147.6,122.0" fill="#d9dee3"/>
+<polygon points="12.0,77.3 45.9,67.8 79.8,99.7 113.7,90.1 147.6,122.0 181.4,112.5 215.3,144.4 215.3,222.4 12.0,155.2 12.0,77.3" fill="#ffffff"/>
+<polygon points="215.3,144.4 308.0,94.3 308.0,172.2 215.3,222.4 215.3,144.4" fill="#ffffff"/>
+<polygon points="215.3,144.4 308.0,94.3 274.1,62.4 181.4,112.5" fill="#c4cbd2"/>
+</g>
+<text x="8.0" y="176.0" font-family="system-ui, sans-serif" font-size="16" text-anchor="start" fill="#970d63" font-weight="bold" stroke="none">3</text>
+<text x="80.0" y="288.0" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#060e15" font-weight="bold" stroke="none">Grabendach</text>
+<g transform="translate(163.0 158.2) scale(0.481)" stroke-width="3.32">
+<polygon points="26.9,79.4 151.4,12.0 222.3,65.9 97.7,133.3 26.9,79.4" fill="#c4cbd2"/>
+<polygon points="97.7,133.3 222.3,65.9 293.1,58.8 168.6,126.2 97.7,133.3" fill="#d9dee3"/>
+<polygon points="168.6,126.2 293.1,58.8 293.1,160.6 168.6,228.0 168.6,126.2" fill="#ffffff"/>
+<polygon points="168.6,228.0 26.9,181.2 26.9,79.4 97.7,133.3 168.6,126.2" fill="#ffffff"/>
+</g>
+<text x="168.0" y="176.0" font-family="system-ui, sans-serif" font-size="16" text-anchor="start" fill="#970d63" font-weight="bold" stroke="none">4</text>
+<text x="240.0" y="288.0" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#060e15" font-weight="bold" stroke="none">Schmetterlingsdach</text>
+</svg>

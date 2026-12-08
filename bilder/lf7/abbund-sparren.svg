@@ -1,0 +1,17 @@
+<svg viewBox="0 0 320 230" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="16" font-weight="bold">
+  <rect x="110" y="154" width="50" height="40" fill="#c4cbd2" stroke="#060e15" stroke-width="1.8"/>
+  <text x="166" y="178" fill="#060e15" font-size="13" font-weight="normal">Fußpfette</text>
+  <polygon points="30,150 270,30 270,86 134,154 110,154 110,166 30,206" fill="#ffffff" stroke="#060e15" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="110,166 110,154 134,154" fill="#970d63" stroke="#970d63" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="110" y1="154" x2="232" y2="93" stroke="#3b434b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="180" y1="75" x2="197.6" y2="110.2" stroke="#970d63" stroke-width="1.8"/>
+  <line x1="175.5" y1="77.2" x2="184.5" y2="72.8" stroke="#970d63" stroke-width="1.8"/>
+  <line x1="193.1" y1="112.4" x2="202.1" y2="108" stroke="#970d63" stroke-width="1.8"/>
+  <text x="208" y="94" fill="#970d63">B</text>
+  <text x="70" y="214" fill="#970d63">A</text>
+  <line x1="86" y1="198" x2="114" y2="159" stroke="#970d63" stroke-width="1.8"/>
+  <circle cx="115" cy="158" r="2.5" fill="#970d63"/>
+  <text x="290" y="28" fill="#970d63">C</text>
+  <line x1="293" y1="34" x2="272" y2="54" stroke="#970d63" stroke-width="1.8"/>
+  <circle cx="271" cy="55" r="2.5" fill="#970d63"/>
+</svg>

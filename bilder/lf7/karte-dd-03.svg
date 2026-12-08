@@ -1,0 +1,36 @@
+<svg viewBox="0 0 320 350" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="12" fill="none" stroke="#060e15" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="30,64 170,64 210,28 70,28" fill="#c4cbd2"/>
+<line x1="43.3" y1="52.0" x2="183.3" y2="52.0" stroke-width="1.2"/>
+<line x1="56.7" y1="40.0" x2="196.7" y2="40.0" stroke-width="1.2"/>
+<polygon points="30,128 170,128 210,92 70,92" stroke="#3b434b" stroke-width="1" stroke-dasharray="5 4"/>
+<polygon points="33.2,125.1 173.2,125.1 179.6,119.4 39.6,119.4" fill="#c4cbd2"/>
+<polygon points="46.8,112.9 186.8,112.9 193.2,107.1 53.2,107.1" fill="#c4cbd2"/>
+<polygon points="60.4,100.6 200.4,100.6 206.8,94.9 66.8,94.9" fill="#c4cbd2"/>
+<polygon points="30,192 170,192 210,156 70,156" stroke="#3b434b" stroke-width="1" stroke-dasharray="5 4"/>
+<polygon points="46.8,192 56.6,192 96.6,156 86.8,156" fill="#970d63" stroke="#970d63"/>
+<polygon points="94.4,192 104.2,192 144.2,156 134.4,156" fill="#970d63" stroke="#970d63"/>
+<polygon points="142.0,192 151.8,192 191.8,156 182.0,156" fill="#970d63" stroke="#970d63"/>
+<polygon points="30,256 170,256 210,220 70,220" fill="#c4cbd2" stroke-dasharray="9 3"/>
+<polygon points="30,320 170,320 210,284 70,284" stroke="#3b434b" stroke-width="1" stroke-dasharray="5 4"/>
+<polygon points="45.4,320 59.4,320 99.4,284 85.4,284" fill="#fff"/>
+<polygon points="93.0,320 107.0,320 147.0,284 133.0,284" fill="#fff"/>
+<polygon points="140.6,320 154.6,320 194.6,284 180.6,284" fill="#fff"/>
+<text x="218" y="48" fill="#060e15" stroke="none" font-weight="700">Deckung</text>
+<text x="218" y="64" fill="#3b434b" stroke="none">Ziegel oder Stein</text>
+<line x1="204" y1="44" x2="214" y2="44" stroke="#3b434b" stroke-width="1.2"/>
+<text x="218" y="112" fill="#060e15" stroke="none" font-weight="700">Dachlatte</text>
+<text x="218" y="128" fill="#3b434b" stroke="none">quer zum Sparren</text>
+<line x1="204" y1="108" x2="214" y2="108" stroke="#3b434b" stroke-width="1.2"/>
+<text x="218" y="176" fill="#970d63" stroke="none" font-weight="700">Konterlatte</text>
+<text x="218" y="192" fill="#3b434b" stroke="none">mit dem Sparren</text>
+<line x1="204" y1="172" x2="214" y2="172" stroke="#3b434b" stroke-width="1.2"/>
+<text x="218" y="240" fill="#060e15" stroke="none" font-weight="700">Unterspannbahn</text>
+<text x="218" y="256" fill="#3b434b" stroke="none">hängt leicht durch</text>
+<line x1="204" y1="236" x2="214" y2="236" stroke="#3b434b" stroke-width="1.2"/>
+<text x="218" y="304" fill="#060e15" stroke="none" font-weight="700">Sparren</text>
+<text x="218" y="320" fill="#3b434b" stroke="none">trägt die Schichten</text>
+<line x1="204" y1="300" x2="214" y2="300" stroke="#3b434b" stroke-width="1.2"/>
+<text x="8" y="16" fill="#060e15" stroke="none" font-weight="700">außen</text>
+<text x="8" y="344" fill="#060e15" stroke="none" font-weight="700">innen</text>
+<line x1="14" y1="26" x2="14" y2="334" stroke="#3b434b" stroke-width="1.2"/>
+</svg>

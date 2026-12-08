@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 270" fill="none" stroke="#060e15" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="14.0,112.0 82.4,112.0 82.4,74.0 48.2,39.8 14.0,74.0" fill="none"/>
+<polygon points="82.4,112.0 133.7,81.2 133.7,43.2 82.4,74.0" fill="none"/>
+<polygon points="82.4,74.0 133.7,43.2 99.5,9.0 48.2,39.8" fill="#c4cbd2"/>
+<text x="8" y="22" font-family="system-ui, sans-serif" font-size="16" text-anchor="start" fill="#970d63" font-weight="bold" stroke="none">A</text>
+<polygon points="174.0,112.0 242.4,112.0 242.4,74.0 194.5,36.0 174.0,74.0" fill="none"/>
+<polygon points="242.4,112.0 293.7,81.2 293.7,43.2 242.4,74.0" fill="none"/>
+<polygon points="242.4,74.0 293.7,43.2 245.8,5.2 194.5,36.0" fill="#c4cbd2"/>
+<text x="168" y="22" font-family="system-ui, sans-serif" font-size="16" text-anchor="start" fill="#970d63" font-weight="bold" stroke="none">B</text>
+<polygon points="14.0,242.0 82.4,242.0 82.4,216.0 14.0,170.0" fill="none"/>
+<polygon points="82.4,242.0 133.7,211.2 133.7,185.2 82.4,216.0" fill="none"/>
+<polygon points="14.0,170.0 90.6,221.5 141.9,190.7 65.3,139.2" fill="#c4cbd2"/>
+<text x="8" y="152" font-family="system-ui, sans-serif" font-size="16" text-anchor="start" fill="#970d63" font-weight="bold" stroke="none">C</text>
+<polygon points="174.0,242.0 242.4,242.0 242.4,204.0 229.1,175.5 208.2,162.2 187.3,175.5 174.0,204.0" fill="none"/>
+<polygon points="242.4,242.0 293.7,211.2 293.7,173.2 242.4,204.0" fill="none"/>
+<polygon points="242.4,204.0 293.7,173.2 280.4,144.7 229.1,175.5" fill="#c4cbd2"/>
+<polygon points="229.1,175.5 280.4,144.7 259.5,131.4 208.2,162.2" fill="#c4cbd2"/>
+<text x="168" y="152" font-family="system-ui, sans-serif" font-size="16" text-anchor="start" fill="#970d63" font-weight="bold" stroke="none">D</text>
+</svg>

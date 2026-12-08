@@ -1,0 +1,19 @@
+<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="13" fill="none" stroke="#060e15" stroke-width="1.8" stroke-linejoin="round">
+<text x="6" y="30" fill="#060e15" stroke="none" font-size="12">außen</text>
+<path d="M38 24 Q44.5 16 51.0 24 T64 24 Q70.5 16 77.0 24 T90 24 Q96.5 16 103.0 24 T116 24 Q122.5 16 129.0 24 T142 24 Q148.5 16 155.0 24 T168 24 Q174.5 16 181.0 24 T194 24 Q200.5 16 207.0 24 T220 24 Q226.5 16 233.0 24 T246 24 Q252.5 16 259.0 24 T272 24 Q278.5 16 285.0 24 T298 24"/>
+<path d="M38 29 Q44.5 21 51.0 29 T64 29 Q70.5 21 77.0 29 T90 29 Q96.5 21 103.0 29 T116 29 Q122.5 21 129.0 29 T142 29 Q148.5 21 155.0 29 T168 29 Q174.5 21 181.0 29 T194 29 Q200.5 21 207.0 29 T220 29 Q226.5 21 233.0 29 T246 29 Q252.5 21 259.0 29 T272 29 Q278.5 21 285.0 29 T298 29" />
+<rect x="38" y="38" width="244" height="12" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<rect x="63" y="50" width="14" height="12" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<rect x="153" y="50" width="14" height="12" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<rect x="243" y="50" width="14" height="12" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<line x1="38" y1="62" x2="282" y2="62" stroke-width="2.4"/>
+<rect x="58" y="62" width="24" height="88" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<rect x="148" y="62" width="24" height="88" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<rect x="238" y="62" width="24" height="88" fill="#fff" stroke="#060e15" stroke-width="1.8"/>
+<rect x="38" y="62" width="20" height="88" fill="#c4cbd2" stroke="#060e15" stroke-width="1.2"/>
+<polyline points="38,66 48,146 58,66" stroke="#3b434b" stroke-width="1"/><rect x="82" y="62" width="66" height="88" fill="#c4cbd2" stroke="#060e15" stroke-width="1.2"/>
+<polyline points="82,66 92,146 102,66 112,146 122,66 132,146 142,66" stroke="#3b434b" stroke-width="1"/><rect x="172" y="62" width="66" height="88" fill="#c4cbd2" stroke="#060e15" stroke-width="1.2"/>
+<polyline points="172,66 182,146 192,66 202,146 212,66 222,146 232,66" stroke="#3b434b" stroke-width="1"/><rect x="262" y="62" width="20" height="88" fill="#c4cbd2" stroke="#060e15" stroke-width="1.2"/>
+<polyline points="262,66 272,146 282,66" stroke="#3b434b" stroke-width="1"/><line x1="38" y1="154" x2="282" y2="154" stroke-width="3" stroke-dasharray="9 3"/>
+<text x="6" y="168" fill="#060e15" stroke="none" font-size="12">innen</text>
+</svg>

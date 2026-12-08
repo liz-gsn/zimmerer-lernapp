@@ -1,0 +1,10 @@
+<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="16" font-weight="bold">
+  <polygon points="30,165 270,165 270,35" fill="#c4cbd2" stroke="#060e15" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="256,165 256,151 270,151" fill="none" stroke="#060e15" stroke-width="1.5"/>
+  <text x="140" y="190" fill="#970d63">A</text>
+  <line x1="30" y1="177" x2="270" y2="177" stroke="#970d63" stroke-width="1.8"/>
+  <text x="290" y="106" fill="#970d63">B</text>
+  <line x1="282" y1="35" x2="282" y2="165" stroke="#970d63" stroke-width="1.8"/>
+  <text x="140" y="88" fill="#970d63">C</text>
+  <text x="22" y="22" fill="#060e15" font-size="13" font-weight="normal">Dachprofil, halbes Dach</text>
+</svg>
